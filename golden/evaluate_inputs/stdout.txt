@@ -1,0 +1,8 @@
+bad_step.csv  error  expected ?  MISMATCH
+fall_cut_13s.csv  none  expected ?  MISMATCH
+fall_cut_30s.csv  fall  expected ?  MISMATCH
+moving_cal.csv  error  expected ?  MISMATCH
+short_4s.csv  error  expected ?  MISMATCH
+confusion: tp 0  fp 0  tn 0  fn 0
+5 file(s): 0 OK, 5 mismatch
+Synthetic data only; not real-world accuracy.

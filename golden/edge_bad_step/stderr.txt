@@ -1,0 +1,1 @@
+error: golden/inputs/bad_step.csv:5: time step must be 0.02 s +/- 0.001 (50 Hz)

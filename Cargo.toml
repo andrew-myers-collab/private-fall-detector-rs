@@ -1,0 +1,13 @@
+[package]
+name = "private-fall-detector-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Local-only accelerometer fall detector rules, a Rust port of private-fall-detector. Not a medical device."
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "falldetect"
+path = "src/main.rs"
+
+[dependencies]

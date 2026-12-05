@@ -1,0 +1,15 @@
+{
+ "files": [
+  {
+   "file": "golden/inputs/fall_cut_13s.csv",
+   "events": [],
+   "outcome": "none"
+  }
+ ],
+ "confusion": {
+  "tp": 0,
+  "fp": 0,
+  "tn": 0,
+  "fn": 0
+ }
+}

@@ -1,0 +1,1 @@
+analyze golden/inputs/no_such_file.csv

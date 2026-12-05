@@ -1,0 +1,128 @@
+{
+ "files": [
+  {
+   "file": "samples/set/drop_device.csv",
+   "events": [
+    {
+     "t_s": 14.0,
+     "id": "FALL",
+     "peak_g": 5.99,
+     "angle_deg": 89.9,
+     "sd_g": 0.019
+    }
+   ],
+   "outcome": "alarm"
+  },
+  {
+   "file": "samples/set/fall_backward.csv",
+   "events": [
+    {
+     "t_s": 14.0,
+     "id": "FALL",
+     "peak_g": 3.79,
+     "angle_deg": 80.3,
+     "sd_g": 0.018
+    }
+   ],
+   "outcome": "alarm"
+  },
+  {
+   "file": "samples/set/fall_cancelled.csv",
+   "events": [
+    {
+     "t_s": 14.0,
+     "id": "FALL",
+     "peak_g": 4.23,
+     "angle_deg": 84.7,
+     "sd_g": 0.019
+    }
+   ],
+   "outcome": "cancelled"
+  },
+  {
+   "file": "samples/set/fall_forward.csv",
+   "events": [
+    {
+     "t_s": 14.0,
+     "id": "FALL",
+     "peak_g": 4.19,
+     "angle_deg": 85.1,
+     "sd_g": 0.022
+    }
+   ],
+   "outcome": "alarm"
+  },
+  {
+   "file": "samples/set/fall_lateral.csv",
+   "events": [
+    {
+     "t_s": 14.0,
+     "id": "FALL",
+     "peak_g": 3.59,
+     "angle_deg": 89.8,
+     "sd_g": 0.019
+    }
+   ],
+   "outcome": "alarm"
+  },
+  {
+   "file": "samples/set/fall_no_freefall.csv",
+   "events": [
+    {
+     "t_s": 14.0,
+     "id": "FALL",
+     "peak_g": 3.3,
+     "angle_deg": 80.0,
+     "sd_g": 0.021
+    }
+   ],
+   "outcome": "alarm"
+  },
+  {
+   "file": "samples/set/fall_then_move.csv",
+   "events": [],
+   "outcome": "none"
+  },
+  {
+   "file": "samples/set/jump.csv",
+   "events": [],
+   "outcome": "none"
+  },
+  {
+   "file": "samples/set/lie_in_bed.csv",
+   "events": [],
+   "outcome": "none"
+  },
+  {
+   "file": "samples/set/run_stairs.csv",
+   "events": [],
+   "outcome": "none"
+  },
+  {
+   "file": "samples/set/sit_down.csv",
+   "events": [],
+   "outcome": "none"
+  },
+  {
+   "file": "samples/set/slow_slide.csv",
+   "events": [],
+   "outcome": "none"
+  },
+  {
+   "file": "samples/set/stumble.csv",
+   "events": [],
+   "outcome": "none"
+  },
+  {
+   "file": "samples/set/walk.csv",
+   "events": [],
+   "outcome": "none"
+  }
+ ],
+ "confusion": {
+  "tp": 5,
+  "fp": 1,
+  "tn": 6,
+  "fn": 2
+ }
+}

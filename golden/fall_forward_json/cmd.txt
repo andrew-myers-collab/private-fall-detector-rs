@@ -1,0 +1,1 @@
+analyze samples/set/fall_forward.csv --format json

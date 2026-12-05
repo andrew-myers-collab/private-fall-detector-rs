@@ -1,0 +1,15 @@
+{
+ "files": [
+  {
+   "file": "samples/set/walk.csv",
+   "events": [],
+   "outcome": "none"
+  }
+ ],
+ "confusion": {
+  "tp": 0,
+  "fp": 0,
+  "tn": 1,
+  "fn": 0
+ }
+}

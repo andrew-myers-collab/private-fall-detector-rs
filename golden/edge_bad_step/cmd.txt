@@ -1,0 +1,1 @@
+analyze golden/inputs/bad_step.csv --format json

@@ -1,0 +1,1 @@
+analyze samples/set/walk.csv --format json

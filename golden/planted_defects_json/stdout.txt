@@ -1,0 +1,33 @@
+{
+ "files": [
+  {
+   "file": "samples/set/drop_device.csv",
+   "events": [
+    {
+     "t_s": 14.0,
+     "id": "FALL",
+     "peak_g": 5.99,
+     "angle_deg": 89.9,
+     "sd_g": 0.019
+    }
+   ],
+   "outcome": "alarm"
+  },
+  {
+   "file": "samples/set/fall_then_move.csv",
+   "events": [],
+   "outcome": "none"
+  },
+  {
+   "file": "samples/set/slow_slide.csv",
+   "events": [],
+   "outcome": "none"
+  }
+ ],
+ "confusion": {
+  "tp": 0,
+  "fp": 1,
+  "tn": 0,
+  "fn": 2
+ }
+}

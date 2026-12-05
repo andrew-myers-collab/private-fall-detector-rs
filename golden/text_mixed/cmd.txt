@@ -1,0 +1,1 @@
+analyze samples/set/fall_cancelled.csv samples/set/fall_forward.csv samples/set/walk.csv samples/set/fall_lateral.csv

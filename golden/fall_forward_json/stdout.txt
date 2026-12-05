@@ -1,0 +1,23 @@
+{
+ "files": [
+  {
+   "file": "samples/set/fall_forward.csv",
+   "events": [
+    {
+     "t_s": 14.0,
+     "id": "FALL",
+     "peak_g": 4.19,
+     "angle_deg": 85.1,
+     "sd_g": 0.022
+    }
+   ],
+   "outcome": "alarm"
+  }
+ ],
+ "confusion": {
+  "tp": 1,
+  "fp": 0,
+  "tn": 0,
+  "fn": 0
+ }
+}

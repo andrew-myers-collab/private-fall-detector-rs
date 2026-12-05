@@ -1,0 +1,4 @@
+samples/set/fall_cancelled.csv: FALL at 14.00 s (impact 4.2 g, angle 85 deg, still) -> CANCELLED at 20.00 s
+samples/set/fall_forward.csv: FALL at 14.00 s (impact 4.2 g, angle 85 deg, still) -> ALARM at 44.00 s
+samples/set/walk.csv: no fall
+samples/set/fall_lateral.csv: FALL at 14.00 s (impact 3.6 g, angle 90 deg, still) -> ALARM at 44.00 s

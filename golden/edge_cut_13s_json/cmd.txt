@@ -1,0 +1,1 @@
+analyze golden/inputs/fall_cut_13s.csv --format json

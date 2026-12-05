@@ -1,0 +1,17 @@
+drop_device.csv  alarm  expected alarm  OK
+fall_backward.csv  alarm  expected alarm  OK
+fall_cancelled.csv  cancelled  expected cancelled  OK
+fall_forward.csv  alarm  expected alarm  OK
+fall_lateral.csv  alarm  expected alarm  OK
+fall_no_freefall.csv  alarm  expected alarm  OK
+fall_then_move.csv  none  expected none  OK
+jump.csv  none  expected none  OK
+lie_in_bed.csv  none  expected none  OK
+run_stairs.csv  none  expected none  OK
+sit_down.csv  none  expected none  OK
+slow_slide.csv  none  expected none  OK
+stumble.csv  none  expected none  OK
+walk.csv  none  expected none  OK
+confusion: tp 5  fp 1  tn 6  fn 2
+14 file(s): 14 OK
+Synthetic data only; not real-world accuracy.

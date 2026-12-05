@@ -1,0 +1,1 @@
+analyze samples/set/drop_device.csv samples/set/fall_then_move.csv samples/set/slow_slide.csv --format json

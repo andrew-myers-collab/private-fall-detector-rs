@@ -1,0 +1,1 @@
+golden/inputs/fall_cut_30s.csv: FALL at 14.00 s (impact 4.2 g, angle 85 deg, still)

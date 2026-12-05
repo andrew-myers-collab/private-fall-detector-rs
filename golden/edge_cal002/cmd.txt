@@ -1,0 +1,1 @@
+analyze golden/inputs/moving_cal.csv

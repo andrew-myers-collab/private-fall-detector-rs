@@ -1,0 +1,1 @@
+analyze golden/inputs/short_4s.csv
