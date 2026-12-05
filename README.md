@@ -4,6 +4,8 @@ not rely on it in place of a listed personal emergency response system or medica
 
 # falldetect (Rust port)
 
+[![ci](https://github.com/andrew-myers-collab/private-fall-detector-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/private-fall-detector-rs/actions/workflows/ci.yml)
+
 A Rust port of the Python project `private-fall-detector`. It has the same rules, rule IDs, rounding, report
 fields and exit codes, and it gives the same output on the same synthetic data.
 
