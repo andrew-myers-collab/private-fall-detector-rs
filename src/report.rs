@@ -125,7 +125,7 @@ mod tests {
 
     #[test]
     fn string_escapes_are_ascii() {
-        assert_eq!(json_str("a\b\"c"), "\"a\\b\\\"c\"");
-        assert_eq!(json_str("caf\u{e9}"), "\"caf\u00e9\"");
+        assert_eq!(json_str("a\u{8}\"c"), "\"a\\b\\\"c\"");
+        assert_eq!(json_str("caf\u{e9}"), "\"caf\\u00e9\"");
     }
 }
